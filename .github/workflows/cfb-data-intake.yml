@@ -712,13 +712,20 @@ jobs:
             --grades "data/pregame_evidence/free-market-final-grades-${{ github.run_id }}.json" \
             --performance "data/pregame_evidence/free-market-performance-${{ github.run_id }}.json" \
             --output "data/pregame_evidence/free-market-acceptance-${{ github.run_id }}.json"
+      - name: Refresh immutable context-state checkout for finish-line grade audit
+        uses: actions/checkout@v4
+        with:
+          ref: context-state
+          path: .context-state
+          persist-credentials: false
       - name: Consolidated model finish-line and graded performance audit
         run: |
           python -m scripts.model_finishline \
             --readiness "data/pregame_evidence/step3e-${{ github.run_id }}/step3f-readiness.json" \
             --grading "data/pregame_evidence/step3g-grading-${{ github.run_id }}.json" \
             --output "data/pregame_evidence/model-finishline-${{ github.run_id }}.json" \
-            --context data/context/upcoming_game_context_2026.json
+            --context data/context/upcoming_game_context_2026.json \
+            --archive-root .context-state
       - name: Confirm GitHub-only research storage
         run: echo "GitHub Actions and context-state are the configured research storage; no AWS credentials or paid archive calls." >> "$GITHUB_STEP_SUMMARY"
       - name: Archive results and raw snapshots
