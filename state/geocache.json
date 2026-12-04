@@ -1160,5 +1160,25 @@
     "country_code": "US",
     "timezone": "America/Chicago",
     "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"Indianapolis\",\"IN\",\"USA\"]": {
+    "latitude": 39.76838,
+    "longitude": -86.15804,
+    "geonames_id": 4259418,
+    "name": "Indianapolis",
+    "admin1": "Indiana",
+    "country_code": "US",
+    "timezone": "America/Indiana/Indianapolis",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"East Rutherford\",\"NJ\",\"USA\"]": {
+    "latitude": 40.83399,
+    "longitude": -74.09709,
+    "geonames_id": 5097459,
+    "name": "East Rutherford",
+    "admin1": "New Jersey",
+    "country_code": "US",
+    "timezone": "America/New_York",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
   }
 }
