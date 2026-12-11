@@ -1180,5 +1180,25 @@
     "country_code": "US",
     "timezone": "America/New_York",
     "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"Montgomery\",\"AL\",\"USA\"]": {
+    "latitude": 32.36681,
+    "longitude": -86.29997,
+    "geonames_id": 4076784,
+    "name": "Montgomery",
+    "admin1": "Alabama",
+    "country_code": "US",
+    "timezone": "America/Chicago",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"Frisco\",\"TX\",\"USA\"]": {
+    "latitude": 33.15067,
+    "longitude": -96.82361,
+    "geonames_id": 4692559,
+    "name": "Frisco",
+    "admin1": "Texas",
+    "country_code": "US",
+    "timezone": "America/Chicago",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
   }
 }
