@@ -1200,5 +1200,15 @@
     "country_code": "US",
     "timezone": "America/Chicago",
     "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"Shreveport\",\"LA\",\"USA\"]": {
+    "latitude": 32.52515,
+    "longitude": -93.75018,
+    "geonames_id": 4341513,
+    "name": "Shreveport",
+    "admin1": "Louisiana",
+    "country_code": "US",
+    "timezone": "America/Chicago",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
   }
 }
