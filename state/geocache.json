@@ -1210,5 +1210,15 @@
     "country_code": "US",
     "timezone": "America/Chicago",
     "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
+  },
+  "[\"Boston\",\"MA\",\"USA\"]": {
+    "latitude": 42.35843,
+    "longitude": -71.05977,
+    "geonames_id": 4930956,
+    "name": "Boston",
+    "admin1": "Massachusetts",
+    "country_code": "US",
+    "timezone": "America/New_York",
+    "precision": "CITY_CENTROID_NOT_STADIUM_COORDINATE"
   }
 }
